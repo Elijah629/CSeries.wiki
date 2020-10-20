@@ -13,7 +13,3 @@ Your request may take 1-3 days if is a big project may take 1-3 weeks
 EXAMPLE:
 
 I would Like to suggest CConsole, its functionality is Console App. Its useful for Nothing Just Fun, Its Language is in C#
-
-NEW SYSTEM!
-
-Coming Soon (CForumHub) (STATUS ACTIVATING SMTP SERVER TAKES 1 DAY AFTER THAT IS DONE)
