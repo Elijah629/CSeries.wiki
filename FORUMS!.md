@@ -16,4 +16,4 @@ I would Like to suggest CConsole, its functionality is Console App. Its useful f
 
 NEW SYSTEM!
 
-Coming Soon (CForumHub)
+Coming Soon (CForumHub) (STATUS ACTIVATING SMTP SERVER TAKES 1 DAY AFTER THAT IS DONE)
